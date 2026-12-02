@@ -1,44 +1,59 @@
-# Manuel García — Backend Engineer
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"/><img src="assets/hero-light.svg" width="100%" alt="Terminal: Manuel García, backend developer que orquesta IA para construir. APIs con NestJS, apps móviles y agentes de Claude en capas."/></picture>
+</p>
 
-TypeScript · NestJS · PostgreSQL · Node.js
+<p align="center">
+<a href="https://www.linkedin.com/in/manuel-alejandro-garc%C3%ADa-207b28230/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
 
-Backend developer enfocado en arquitectura limpia, APIs escalables y código que se puede mantener. Visión full stack con foco profesional en el servidor.
+Backend developer con foco en **TypeScript, NestJS y PostgreSQL**, y visión de producto completo: API, app, deploy y lo que viene después. Trabajo con IA como un equipo, no como un autocompletado: cada tarea va al agente indicado, en el modelo justo, y nada se da por terminado sin verificación.
 
----
+```ts
+const manuel = {
+  backend:  ["NestJS", "Node.js", "PostgreSQL", "APIs REST", "auth JWT + OAuth"],
+  ia:       ["Claude Code", "orquestación por capas", "subagentes", "hooks", "MCP"],
+  motion:   ["video 2D y 3D", "Remotion", "Three.js"],
+  método:   "spec → plan → código → verificación",
+  regla:    "lo irreversible pasa por un humano",
+};
+```
 
-## Stack
+## ▍ En producción
 
-**Backend**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cachibache-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/cachibache-light.svg"/><img src="assets/cachibache-light.svg" width="100%" alt="CachiBache: app ciudadana para reportar baches con foto y GPS, mapa y seguimiento por estados, panel de administración, push y reportes en PDF. NestJS, PostgreSQL, React Native, Expo y Railway."/></picture>
 
-**Frontend / Mobile**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat&logo=react&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+<sub>Proyecto de la facultad, hecho en equipo y llevado a producción: API NestJS en Railway y APK de Android. Repo: <a href="https://github.com/Manuelgarcia1/CachiBache">CachiBache</a>.</sub>
 
-**DevOps**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ebooks-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/ebooks-light.svg"/><img src="assets/ebooks-light.svg" width="100%" alt="Kit de tiendas de ebook: cuatro tiendas en vivo con el mismo proceso: landing, cobro con Mercado Pago, entrega automática por mail, panel admin, CI/CD y Conversions API."/></picture>
 
----
+## ▍ Cómo trabajo con IA
 
-## Actualmente
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/orquestador-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/orquestador-light.svg"/><img src="assets/orquestador-light.svg" width="100%" alt="Ruteo de IA por capas: el director clasifica cada pedido y le asigna un nivel de modelo de M0 a M5; todo cambio cierra con un verificador."/></picture>
 
-- Construyendo APIs en producción con NestJS + PostgreSQL
-- Explorando arquitectura de microservicios y event-driven patterns
-- Abierto a oportunidades backend en TypeScript/Node.js
+Armé mi propio **orquestador sobre Claude Code**: un director que conversa, clasifica y delega en una veintena de subagentes especialistas (datos, backend, interfaces, seguridad, tests, revisión).
 
----
+- **Modelos por capas.** Seis niveles, de Haiku a Fable. Cada tarea va al más bajo que la resuelve: lo mecánico no gasta un modelo grande y lo difícil no se le da a uno chico. Menos tokens, menos tiempo, mismo resultado.
+- **Verificación obligatoria.** Todo cambio cierra con un verificador que corre tests, tipos, lint y build contra el criterio de aceptación. Si falla, se reintenta y después se escala un nivel, con el informe.
+- **Aprende de sí mismo.** Cada escalada deja una lección («tipo de tarea → nivel que funcionó») que ajusta el ruteo siguiente.
+- **Entornos seguros.** Hooks que avisan cuando un pedido entra en zona de riesgo (auth, pagos, migraciones, borrados, secretos, producción). Ahí escribe el modelo más fuerte, revisa uno superior y lo irreversible espera mi confirmación. Los tests no se tocan para que pasen.
+- **Contexto ordenado.** Memoria persistente entre sesiones, una ficha por repo, planes en `docs/planes/` con su bitácora y un hook que comprime la salida de la terminal para no gastar contexto.
 
-## Contacto
+## ▍ Stack
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manuel-alejandro-garc%C3%ADa-207b28230/)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"/><img src="assets/stack-light.svg" width="100%" alt="Stack en forma de teclado. Backend: TypeScript, Node.js, NestJS, PostgreSQL, TypeORM, Prisma, Redis, Supabase. Web y app: Next.js, React, React Native, Expo, Astro, Tailwind, Angular. IA: Claude Code, subagentes, hooks, skills, MCP, memoria. Ops: Docker, GitHub Actions, Vercel, Railway, Linux y VPS, Playwright, Jest. Motion: Remotion, Three.js, React Three Fiber, GSAP, Framer Motion, Figma."/></picture>
+
+Además: Mercado Pago (Checkout Pro y webhooks), WhatsApp Cloud API, Meta Pixel + Conversions API, Firebase Cloud Messaging, Cloudinary.
+
+## ▍ Diseño y motion
+
+Hago **videos animados en 2D y 3D** para redes con un pipeline propio: del guion al render final, con control de calidad medido en cada etapa. Remotion y Three.js para la animación, y la misma mano para webs con movimiento (GSAP, Lenis, Framer Motion) y diseño en Figma.
+
+<sub>Los detalles del pipeline los cuento en una charla, no en un README.</sub>
+
+## ▍ Cómo soy trabajando
+
+- **Ordenado por defecto.** Spec antes que código, un plan por feature y una bitácora de lo que se decidió.
+- **Lo mínimo que funciona completo.** Sin abstracciones de más, sin features que nadie pidió.
+- **Seguridad sin negociar.** Validación en los bordes, secretos fuera del repo, permisos al mínimo.
+
+<p align="center"><sub><code>$ exit 0</code></sub></p>
