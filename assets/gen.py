@@ -68,9 +68,9 @@ def hero(t):
     b = window(24, 24, W - 48, 290, t, "manuel@dev: ~")
     lines = [
         [("$ ", t["green"]), ("whoami", t["text"])],
-        [("Manuel García · backend developer · orquesto IA para construir", t["text"])],
+        [("Manuel García · software engineer & AI orchestrator", t["text"])],
         [("$ ", t["green"]), ("cat foco.txt", t["text"])],
-        [("APIs con NestJS · apps móviles · agentes de Claude en capas", t["blue"])],
+        [("arquitectura · backend · apps · agentes de IA · motion 2D/3D", t["blue"])],
         [("$ ", t["green"]), ("ruta ", t["text"]), ('"feature nueva"', t["amber"])],
         [("→ arquitecto M5 · datos M2 · backend M2 · verificador ", t["muted"]), ("PASS ✓", t["green"])],
     ]
@@ -96,7 +96,7 @@ def hero(t):
         k, w = key(x, 345, label, t, h=52, size=15, color=color)
         b += k
         x += w + 10
-    return svg(W, H, b, t, "Terminal: Manuel García, backend developer que orquesta IA para construir")
+    return svg(W, H, b, t, "Terminal: Manuel García, software engineer y AI orchestrator: arquitectura, backend, apps, agentes de IA y motion 2D/3D")
 
 
 # ---------- orquestador ----------

@@ -1,15 +1,18 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"/><img src="assets/hero-light.svg" width="100%" alt="Terminal: Manuel García, backend developer que orquesta IA para construir. APIs con NestJS, apps móviles y agentes de Claude en capas."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"/><img src="assets/hero-light.svg" width="100%" alt="Terminal: Manuel García, software engineer y AI orchestrator: arquitectura, backend, apps, agentes de IA y motion 2D/3D."/></picture>
 </p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/manuel-alejandro-garc%C3%ADa-207b28230/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-Backend developer con foco en **TypeScript, NestJS y PostgreSQL**, y visión de producto completo: API, app, deploy y lo que viene después. Trabajo con IA como un equipo, no como un autocompletado: cada tarea va al agente indicado, en el modelo justo, y nada se da por terminado sin verificación.
+**Software Engineer & AI Orchestrator.** Diseño y construyo productos de punta a punta: arquitectura, backend, apps y web, con la IA trabajando como un equipo que yo dirijo. Cada tarea arranca con un plan, va al agente especialista y al modelo justo, pasa por guardas de seguridad y no se da por terminada sin verificación. No es *vibe coding*: es ingeniería con más manos.
+
+Y del otro lado, motion: animo videos 2D y 3D con un pipeline propio.
 
 ```ts
 const manuel = {
+  rol:      "Software Engineer & AI Orchestrator",
   backend:  ["NestJS", "Node.js", "PostgreSQL", "APIs REST", "auth JWT + OAuth"],
   ia:       ["Claude Code", "orquestación por capas", "subagentes", "hooks", "MCP"],
   motion:   ["video 2D y 3D", "Remotion", "Three.js"],
