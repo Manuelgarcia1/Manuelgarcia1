@@ -31,7 +31,9 @@ const manuel = {
 
 <sub>Proyecto de la facultad, hecho en equipo y llevado a producción: API NestJS en Railway y APK de Android. Repo: <a href="https://github.com/Manuelgarcia1/CachiBache">CachiBache</a>.</sub>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ebooks-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/ebooks-light.svg"/><img src="assets/ebooks-light.svg" width="100%" alt="Kit de tiendas de ebook: cuatro tiendas en vivo con el mismo proceso: landing, cobro con Mercado Pago, entrega automática por mail, panel admin, CI/CD y Conversions API."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ebooks-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/ebooks-light.svg"/><img src="assets/ebooks-light.svg" width="100%" alt="Fábrica de tiendas de ebook: un agente propio que levanta una tienda entera, del ebook a la landing, el cobro con Mercado Pago, la entrega automática, el panel, el CI/CD y la primera campaña. Cuatro tiendas en vivo."/></picture>
+
+<sub>Un proceso escrito una sola vez y convertido en herramienta: pido una tienda nueva y el agente la construye paso a paso, con specs encadenadas y verificación en cada etapa. De cada tienda solo se diseña de cero la landing. Ya son cuatro en producción.</sub>
 
 ## ▍ Cómo trabajo con IA
 

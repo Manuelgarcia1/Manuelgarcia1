@@ -165,10 +165,10 @@ def cachibache(t):
 
 
 def ebooks(t):
-    return card(t, "~/produccion/tiendas-ebook", "4 tiendas live", "Kit de tiendas de ebook",
-                ["Un proceso escrito una vez y repetido: landing, cobro con Mercado Pago, entrega",
-                 "automática por mail, panel admin, CI/CD, píxel + Conversions API y campaña."],
-                ["Next.js", "Mercado Pago", "Webhooks", "Supabase", "Meta CAPI", "Vercel", "specs encadenadas"],
+    return card(t, "~/produccion/fabrica-ebook", "4 tiendas live", "Fábrica de tiendas de ebook",
+                ["Un agente propio que levanta una tienda entera: arma el ebook, la landing, el cobro",
+                 "con Mercado Pago, la entrega automática, el panel, el CI/CD y la primera campaña."],
+                ["agente + skill", "ebook en PDF", "Next.js", "Mercado Pago", "Webhooks", "Supabase", "Meta CAPI", "Vercel"],
                 "eb")
 
 
