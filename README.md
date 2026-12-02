@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=3"/><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=3"/><img src="assets/hero-light.svg?v=3" width="100%" alt="Terminal: Manuel García, software engineer y AI orchestrator: arquitectura, backend, apps, agentes de IA y motion 2D/3D."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"/><img src="assets/banner-light.svg" width="100%" alt="Terminal: Manuel García, software engineer y AI orchestrator: arquitectura, backend, apps, agentes de IA y motion 2D/3D."/></picture>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/manuel-alejandro-garc%C3%ADa-207b28230/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -9,13 +9,13 @@ Me apasiona construir, y me tomo en serio cómo se construye. Diseño productos 
 ## En producción
 
 <p>
-<a href="https://github.com/Manuelgarcia1/CachiBache"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cachibache-dark.svg?v=3"/><source media="(prefers-color-scheme: light)" srcset="assets/cachibache-light.svg?v=3"/><img src="assets/cachibache-light.svg?v=3" width="49%" alt="CachiBache: reportá un bache con foto y GPS, seguilo en el mapa y recibí un push cuando lo arreglan. Panel admin y reportes en PDF. NestJS, PostgreSQL, React Native, Expo y Railway."/></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ebooks-dark.svg?v=3"/><source media="(prefers-color-scheme: light)" srcset="assets/ebooks-light.svg?v=3"/><img src="assets/ebooks-light.svg?v=3" width="49%" alt="Fábrica de tiendas: un agente propio levanta una tienda entera, del ebook a la landing, el cobro con Mercado Pago, la entrega automática, el panel, el CI/CD y la campaña. Cuatro tiendas en vivo."/></picture>
+<a href="https://github.com/Manuelgarcia1/CachiBache"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyecto-cachibache-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/proyecto-cachibache-light.svg"/><img src="assets/proyecto-cachibache-light.svg" width="49%" alt="CachiBache: reportá un bache con foto y GPS, seguilo en el mapa y recibí un push cuando lo arreglan. Panel admin y reportes en PDF. NestJS, PostgreSQL, React Native, Expo y Railway."/></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyecto-ebooks-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/proyecto-ebooks-light.svg"/><img src="assets/proyecto-ebooks-light.svg" width="49%" alt="Fábrica de tiendas: un agente propio levanta una tienda entera, del ebook a la landing, el cobro con Mercado Pago, la entrega automática, el panel, el CI/CD y la campaña. Cuatro tiendas en vivo."/></picture>
 </p>
 
 ## Cómo orquesto la IA
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/orquestador-dark.svg?v=3"/><source media="(prefers-color-scheme: light)" srcset="assets/orquestador-light.svg?v=3"/><img src="assets/orquestador-light.svg?v=3" width="100%" alt="Ruteo por capas: el director asigna a cada tarea un nivel de modelo de M0 a M5 y todo cierra con un verificador."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ruteo-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/ruteo-light.svg"/><img src="assets/ruteo-light.svg" width="100%" alt="Ruteo por capas: el director asigna a cada tarea un nivel de modelo de M0 a M5 y todo cierra con un verificador."/></picture>
 
 Un director sobre **Claude Code** que clasifica y delega en 20+ subagentes especialistas. Cada tarea va al modelo más chico que la resuelve: **menos tokens, menos tiempo, mismo resultado**. Los hooks frenan lo riesgoso, la memoria persiste entre sesiones y cada escalada deja una lección que afina el ruteo.
 

@@ -205,8 +205,8 @@ def stack(t):
 if __name__ == "__main__":
     for old in OUT.glob("*.svg"):
         old.unlink()
-    for name, fn in [("hero", hero), ("orquestador", orquestador), ("cachibache", cachibache),
-                     ("ebooks", ebooks)]:
+    for name, fn in [("banner", hero), ("ruteo", orquestador), ("proyecto-cachibache", cachibache),
+                     ("proyecto-ebooks", ebooks)]:
         for theme, t in THEMES.items():
             (OUT / f"{name}-{theme}.svg").write_text(fn(t), encoding="utf-8")
     print("ok")
