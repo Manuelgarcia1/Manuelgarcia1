@@ -6,9 +6,13 @@
 <a href="https://www.linkedin.com/in/manuel-alejandro-garc%C3%ADa-207b28230/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-**Software Engineer & AI Orchestrator.** Diseño y construyo productos de punta a punta: arquitectura, backend, apps y web, con la IA trabajando como un equipo que yo dirijo. Cada tarea arranca con un plan, va al agente especialista y al modelo justo, pasa por guardas de seguridad y no se da por terminada sin verificación. No es *vibe coding*: es ingeniería con más manos.
+**Software Engineer & AI Orchestrator.**
 
-Y del otro lado, motion: animo videos 2D y 3D con un pipeline propio.
+Me apasiona construir, y me tomo en serio cómo se construye. Diseño productos de punta a punta (arquitectura, backend, apps y web) con un equipo de agentes de IA que armé y dirijo yo: cada uno con su especialidad, su modelo y sus límites.
+
+La IA me da velocidad; el control lo pongo yo. Nada arranca sin plan, nada toca pagos, datos o producción sin guardas, y nada se da por terminado sin una verificación que lo pruebe. Así el futuro se vuelve algo que se puede auditar, no una apuesta.
+
+Y cuando no estoy en la terminal, estoy animando: videos 2D y 3D con un pipeline que también construí yo.
 
 ```ts
 const manuel = {
