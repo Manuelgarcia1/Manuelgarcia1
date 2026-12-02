@@ -196,10 +196,78 @@ def orquestador(t, uid="o"):
     return doc(W, H, b, t, uid, "Ruteo por capas: el director asigna a cada tarea un nivel de modelo de M0 a M5 y todo cierra con un verificador.")
 
 
+# ---------- motion: escena animada ----------
+def motion(t, uid="m"):
+    W, H = 1000, 270
+    b = frame(14, 22, W - 28, H - 36, t, "MOTION.studio // 2D · 3D", t["amber"])
+    ink, c = t["text"], t["cyan"]
+    # escritorio, monitor y código que se escribe solo
+    b += f'<line x1="60" y1="200" x2="410" y2="200" stroke="{t["muted"]}" stroke-width="2"/>'
+    b += (f'<rect x="215" y="72" width="180" height="108" rx="6" fill="{t["bg"]}" stroke="{c}" stroke-width="2"/>'
+          f'<path d="M297 180v12h16v-12" fill="none" stroke="{t["muted"]}" stroke-width="2"/>')
+    for i, (w, col) in enumerate([(120, t["violet"]), (90, c), (140, t["green"]), (70, c), (110, t["amber"])]):
+        d = i * 0.6
+        b += (f'<rect x="{230 + (i % 2) * 12}" y="{88 + i * 17}" height="7" rx="3" fill="{col}" width="0">'
+              f'<animate attributeName="width" values="0;0;{w};{w};0" keyTimes="0;{d/5:.2f};{(d+0.6)/5:.2f};.92;1" '
+              f'dur="5s" repeatCount="indefinite"/></rect>')
+    # vos: cabeza, cuerpo, silla y el brazo que teclea
+    b += (f'<g><animateTransform attributeName="transform" type="translate" values="0 0;0 1.5;0 0" dur="1.6s" repeatCount="indefinite"/>'
+          f'<circle cx="140" cy="104" r="18" fill="{ink}"/>'
+          f'<path d="M140 124 q-14 30 -6 62" fill="none" stroke="{ink}" stroke-width="12" stroke-linecap="round"/></g>'
+          f'<path d="M108 200 v-14 h44 M118 200 v-50" fill="none" stroke="{t["muted"]}" stroke-width="3" stroke-linecap="round"/>'
+          f'<rect x="185" y="186" width="70" height="7" rx="2" fill="{t["muted"]}"/>'
+          f'<path d="M144 140 L198 176" stroke="{ink}" stroke-width="7" stroke-linecap="round">'
+          f'<animate attributeName="d" values="M144 140 L198 176;M144 140 L210 180;M144 140 L198 176" dur=".35s" repeatCount="indefinite"/></path>')
+    # el agente: flota, parpadea y avisa
+    b += (f'<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="2.4s" repeatCount="indefinite"/>'
+          f'<line x1="448" y1="70" x2="448" y2="82" stroke="{t["violet"]}" stroke-width="2"/>'
+          f'<circle cx="448" cy="66" r="4" fill="{t["violet"]}" filter="url(#glow{uid})"><animate attributeName="opacity" values="1;.3;1" dur="1s" repeatCount="indefinite"/></circle>'
+          f'<rect x="426" y="82" width="44" height="34" rx="9" fill="{t["bg"]}" stroke="{t["violet"]}" stroke-width="2"/>'
+          + "".join(f'<ellipse cx="{x}" cy="99" rx="4" ry="5" fill="{t["violet"]}"><animate attributeName="ry" values="5;5;.5;5" keyTimes="0;.9;.95;1" dur="3s" repeatCount="indefinite"/></ellipse>' for x in (440, 456))
+          + f'<rect x="434" y="122" width="28" height="18" rx="5" fill="none" stroke="{t["violet"]}" stroke-width="2"/>'
+          f'<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.55;.6;.9;1" dur="5s" repeatCount="indefinite"/>'
+          f'<rect x="478" y="70" width="84" height="26" rx="6" fill="{t["green"]}" fill-opacity=".12" stroke="{t["green"]}"/>'
+          + T(520, 88, "render ✓", t["green"], 12, 700, "middle") + '</g></g>')
+    # cubo 3D en wireframe que gira (cuadros precalculados)
+    cx, cy, s = 640, 112, 32
+    pts = [(x, y, z) for x in (-1, 1) for y in (-1, 1) for z in (-1, 1)]
+    edges = [(a, b2) for a in range(8) for b2 in range(a + 1, 8) if sum(p != q for p, q in zip(pts[a], pts[b2])) == 1]
+    frames = []
+    for k in range(25):
+        a = 2 * math.pi * k / 24
+        pr = []
+        for x, y, z in pts:
+            x1, z1 = x * math.cos(a) - z * math.sin(a), x * math.sin(a) + z * math.cos(a)
+            y1, z2 = y * math.cos(0.5) - z1 * math.sin(0.5), y * math.sin(0.5) + z1 * math.cos(0.5)
+            f = 3.2 / (3.2 + z2)
+            pr.append((cx + x1 * s * f, cy + y1 * s * f))
+        frames.append("".join(f"M{pr[i][0]:.1f} {pr[i][1]:.1f}L{pr[j][0]:.1f} {pr[j][1]:.1f}" for i, j in edges))
+    b += (f'<path d="{frames[0]}" fill="none" stroke="{c}" stroke-width="2" stroke-linejoin="round" filter="url(#glow{uid})">'
+          f'<animate attributeName="d" values="{";".join(frames)}" dur="8s" repeatCount="indefinite"/></path>')
+    b += T(640, 196, "3D", t["muted"], 11, 700, "middle")
+    # forma 2D que se transforma
+    b += (f'<rect x="742" y="84" width="60" height="60" rx="4" fill="{t["amber"]}" fill-opacity=".85">'
+          f'<animate attributeName="rx" values="4;30;4" dur="3s" repeatCount="indefinite"/>'
+          f'<animateTransform attributeName="transform" type="rotate" values="0 772 114;90 772 114;0 772 114" dur="3s" repeatCount="indefinite"/></rect>'
+          + T(772, 196, "2D", t["muted"], 11, 700, "middle"))
+    b += (f'<circle cx="880" cy="114" r="10" fill="{t["green"]}"><animate attributeName="cy" values="74;150;74" dur="1.1s" '
+          f'calcMode="spline" keySplines=".5 0 1 1;0 0 .5 1" repeatCount="indefinite"/></circle>'
+          f'<line x1="855" y1="162" x2="905" y2="162" stroke="{t["muted"]}" stroke-width="2"/>' + T(880, 196, "física", t["muted"], 11, 700, "middle"))
+    # línea de tiempo con cursor de reproducción
+    b += f'<line x1="560" y1="216" x2="940" y2="216" stroke="{t["line"]}" stroke-width="6" stroke-linecap="round"/>'
+    for x in (590, 660, 735, 800, 880, 925):
+        b += f'<rect x="{x-5}" y="211" width="10" height="10" fill="{t["amber"]}" transform="rotate(45 {x} 216)"/>'
+    b += (f'<line y1="204" y2="228" stroke="{t["red"]}" stroke-width="2"><animate attributeName="x1" values="560;940" dur="5s" repeatCount="indefinite"/>'
+          f'<animate attributeName="x2" values="560;940" dur="5s" repeatCount="indefinite"/></line>')
+    b += T(60, 226, "guion → voz → animación → QA → render", t["muted"], 12, 600)
+    b += scan(W, H, uid, 6)
+    return doc(W, H, b, t, uid, "Motion: alguien programando en la compu con un agente de IA al lado que avisa render listo; un cubo 3D girando, formas 2D animadas y una línea de tiempo.")
+
+
 if __name__ == "__main__":
     for old in OUT.glob("*.svg"):
         old.unlink()
-    for name, fn in [("hero", hero), ("cachibache", cachibache), ("ebooks", ebooks), ("orquestador", orquestador)]:
+    for name, fn in [("hero", hero), ("cachibache", cachibache), ("ebooks", ebooks), ("orquestador", orquestador), ("motion", motion)]:
         for theme, t in THEMES.items():
             (OUT / f"{name}-{theme}.svg").write_text(fn(t), encoding="utf-8")
     print("ok")

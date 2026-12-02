@@ -32,6 +32,8 @@ Un director sobre **Claude Code** que clasifica y delega en 20+ subagentes espec
 
 ### ⟡ Motion
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/motion-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/motion-light.svg"/><img src="assets/motion-light.svg" width="100%" alt="Motion: alguien programando con un agente de IA al lado que avisa render listo, un cubo 3D girando, formas 2D animadas y una línea de tiempo."/></picture>
+
 Videos animados **2D y 3D** para redes, con un pipeline propio del guion al render y control de calidad medido en cada etapa. Los detalles, en una charla.
 
 <p align="center"><sub><code>// construido con método · verificado antes de salir</code></sub></p>
