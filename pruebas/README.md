@@ -31,6 +31,13 @@ Se borra antes de publicar. Cada sección es una prueba P-xx del plan.
 <img id="p05w" src="p05-clip.webp" alt="P-05 clip en WebP animado de veinticuatro cuadros" width="480" height="270">
 <img id="p05g" src="p05-clip.gif" alt="P-05 mismo clip en GIF de veinticuatro cuadros" width="480" height="270">
 
+Con reposo por movimiento reducido (picture con imagen fija):
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="p05-estatico.png">
+  <img src="p05-clip.webp" alt="P-05 clip en WebP animado con imagen fija cuando se pide movimiento reducido" width="480" height="270">
+</picture>
+
 ## P-06 variantes mobile por media
 
 <picture>
