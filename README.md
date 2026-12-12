@@ -2,7 +2,7 @@
 
 <p><a href="https://www.linkedin.com/in/manuel-alejandro-garc%C3%ADa-207b28230/"><picture><img src="assets/tecla-linkedin-dark.svg" width="164" alt="LinkedIn de Manuel García"/></picture></a> <a href="mailto:manuelalejandrogarcia@live.com.ar"><picture><img src="assets/tecla-email-dark.svg" width="164" alt="Email: manuelalejandrogarcia@live.com.ar"/></picture></a></p>
 
-Programo desde Bolívar para cualquier lado. Hago tiendas que cobran y entregan solas, apps y paneles para que un negocio funcione sin estar encima.
+Desde Argentina hago tiendas que cobran y entregan solas, apps y paneles para que un negocio funcione sin estar encima.
 
 Hace un tiempo dejé de escribir todo el código a mano. Ahora tengo 14 agentes de IA trabajando conmigo, y los manejo como a un equipo: nadie arranca sin un plan, nadie toca plata ni datos sin que yo diga que sí, y nada se da por terminado hasta que otro lo prueba.
 
@@ -10,7 +10,7 @@ Hace un tiempo dejé de escribir todo el código a mano. Ahora tengo 14 agentes 
 
 <picture><source media="(max-width: 600px)" srcset="assets/partitura-movil-dark.svg"/><img src="assets/partitura-dark.svg" width="100%" alt="Así viaja un pedido: Manuel pide, el director rutea, el arquitecto planifica, Manuel da el OK, los agentes construyen en paralelo, el verificador devuelve FAIL, se reintenta y cierra con PASS."/></picture>
 
-Lo chico lo resuelvo directo. Lo grande arranca con un plan que apruebo yo, cada parte va al modelo más barato que la hace bien, y al final un verificador dice si pasa o no pasa.
+<picture><source media="(max-width: 600px)" srcset="assets/metodo-movil-dark.svg"/><img src="assets/metodo-dark.svg" width="100%" alt="Mi método en siete tarjetas: plan primero, el modelo justo, otro revisa, si falla sube, lecciones, skills y memoria, y Super Terminal."/></picture>
 
 ## Proyectos
 
