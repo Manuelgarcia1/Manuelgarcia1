@@ -1,37 +1,51 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"/><img src="assets/banner-light.svg" width="100%" alt="Terminal: Manuel García, software engineer y AI orchestrator: arquitectura, backend, apps, agentes de IA y motion 2D/3D."/></picture>
+> **Vista previa en la rama `rediseno`.** No es la portada pública. Tipografía de las frases y textos todavía en ajuste.
 
-<p align="center">
-<a href="https://www.linkedin.com/in/manuel-alejandro-garc%C3%ADa-207b28230/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="previa/hero-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/hero-light.svg"/><img src="previa/hero-dark.svg" width="100%" alt="Manuel García, software engineer que dirige un equipo de agentes de IA. La IA me da velocidad. El control lo pongo yo."/></picture>
 
-Me apasiona construir, y me tomo en serio cómo se construye. Diseño productos de punta a punta (arquitectura, backend, apps y web) con un equipo de agentes de IA que armé y dirijo yo. Nada arranca sin plan, nada toca pagos, datos o producción sin guardas, y nada se da por terminado sin una verificación que lo pruebe.
+<p><a href="https://www.linkedin.com/in/manuel-alejandro-garc%C3%ADa-207b28230/"><picture><source media="(prefers-color-scheme: dark)" srcset="previa/tecla-linkedin-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/tecla-linkedin-light.svg"/><img src="previa/tecla-linkedin-dark.svg" width="49%" alt="LinkedIn de Manuel García"/></picture></a> <a href="mailto:manuelalejandrogarcia@live.com.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="previa/tecla-email-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/tecla-email-light.svg"/><img src="previa/tecla-email-dark.svg" width="49%" alt="Email: manuelalejandrogarcia@live.com.ar"/></picture></a></p>
 
-## En producción
+Programo desde Bolívar para cualquier lado. Hago tiendas que cobran y entregan solas, apps y paneles para que un negocio funcione sin estar encima.
 
-<p>
-<a href="https://github.com/Manuelgarcia1/CachiBache"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyecto-cachibache-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/proyecto-cachibache-light.svg"/><img src="assets/proyecto-cachibache-light.svg" width="49%" alt="CachiBache: reportá un bache con foto y GPS, seguilo en el mapa y recibí un push cuando lo arreglan. Panel admin y reportes en PDF. NestJS, PostgreSQL, React Native, Expo y Railway."/></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyecto-ebooks-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/proyecto-ebooks-light.svg"/><img src="assets/proyecto-ebooks-light.svg" width="49%" alt="Fábrica de tiendas: un agente propio levanta una tienda entera, del ebook a la landing, el cobro con Mercado Pago, la entrega automática, el panel, el CI/CD y la campaña. Cuatro tiendas en vivo."/></picture>
-</p>
+Hace un tiempo dejé de escribir todo el código a mano. Ahora tengo 14 agentes de IA trabajando conmigo, y los manejo como a un equipo: nadie arranca sin un plan, nadie toca plata ni datos sin que yo diga que sí, y nada se da por terminado hasta que otro lo prueba.
 
 ## Cómo orquesto la IA
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ruteo-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/ruteo-light.svg"/><img src="assets/ruteo-light.svg" width="100%" alt="Ruteo por capas: el director asigna a cada tarea un nivel de modelo de M0 a M5 y todo cierra con un verificador."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="previa/partitura-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/partitura-light.svg"/><img src="previa/partitura-dark.svg" width="100%" alt="Así viaja un pedido: Manuel pide, el director rutea, el arquitecto planifica, Manuel da el OK, los agentes construyen en paralelo, el verificador devuelve FAIL, se reintenta y cierra con PASS."/></picture>
 
-Un director sobre **Claude Code** que clasifica y delega en 20+ subagentes especialistas. Cada tarea va al modelo más chico que la resuelve: **menos tokens, menos tiempo, mismo resultado**. Los hooks frenan lo riesgoso, la memoria persiste entre sesiones y cada escalada deja una lección que afina el ruteo.
+Lo chico lo resuelvo directo. Lo grande pasa por un arquitecto que escribe el plan, yo lo leo, y recién ahí se pone a trabajar el resto. Cada parte va al modelo más barato que la puede hacer bien: no uso un cañón para matar una mosca. Al final, un verificador corre las pruebas. No escribe código, solo dice si pasa o no pasa.
+
+- **Plan primero.** Lo grande arranca con tareas y criterios por escrito. Si dos partes no se pisan, van en paralelo.
+- **El modelo justo.** Seis niveles, de M0 a M5. Lo mecánico va al más chico; el más grande queda para planificar y para lo difícil.
+- **Otro revisa.** En pagos, datos o producción revisa un agente más grande que el que escribió. Y lo que no tiene vuelta atrás espera mi OK.
+- **Si falla, sube.** Primera vez, vuelve con el informe. Segunda, lo agarra otro un nivel arriba. Si una prueba molesta, no se toca la prueba: se arregla el código.
+- **Cada tropiezo queda anotado.** Cuando algo tuvo que escalar, se guarda qué funcionó. La próxima vez arranca sabiendo.
+
+Las tareas que se repiten las tengo escritas como skills (11 propias): armar una tienda, escribir un anuncio, hacer un video. Y la memoria pasa de una sesión a la otra, así no le explico lo mismo dos veces.
+
+**Super Terminal** es mi puesto de trabajo: una terminal partida en tres y una barra que me muestra qué modelo está corriendo, cuánto contexto queda y cuánta cuota gasté. La sala de control con el árbol de agentes en vivo todavía es un plan.
+
+## Proyectos
+
+Casi todo lo que hago es privado porque está en uso. Si querés ver código o una demo, escribime.
+
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="previa/proyecto-tiendas-mobile-dark.svg"/><source media="(max-width: 600px)" srcset="previa/proyecto-tiendas-mobile-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="previa/proyecto-tiendas-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/proyecto-tiendas-light.svg"/><img src="previa/proyecto-tiendas-dark.svg" width="49%" alt="Tiendas de ebooks, 3 en vivo: cobran con Mercado Pago, confirman el pago y entregan el archivo solas."/></picture> <a href="https://github.com/Manuelgarcia1/CachiBache"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="previa/proyecto-cachibache-mobile-dark.svg"/><source media="(max-width: 600px)" srcset="previa/proyecto-cachibache-mobile-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="previa/proyecto-cachibache-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/proyecto-cachibache-light.svg"/><img src="previa/proyecto-cachibache-dark.svg" width="49%" alt="CachiBache, código abierto: app para reportar baches con foto y GPS, mapa, avisos, panel y reportes en PDF."/></picture></a></p>
 
 ## Stack
 
-<table>
-<tr><td><b>backend</b></td><td><img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,postgres,prisma,redis,supabase,firebase&perline=8" height="40" alt="TypeScript, Node.js, NestJS, PostgreSQL, Prisma, Redis, Supabase, Firebase"/></td></tr>
-<tr><td><b>web · app</b></td><td><img src="https://skillicons.dev/icons?i=nextjs,react,astro,tailwind,angular,vite&perline=8" height="40" alt="Next.js, React y React Native, Astro, Tailwind, Angular, Vite"/></td></tr>
-<tr><td><b>ia</b></td><td><img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/> <img src="https://img.shields.io/badge/MCP-111111?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP"/> <img src="https://img.shields.io/badge/subagentes_·_hooks_·_skills-1e2a3d?style=for-the-badge&logo=anthropic&logoColor=white" alt="subagentes, hooks y skills"/></td></tr>
-<tr><td><b>ops</b></td><td><img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,linux,jest,git&perline=8" height="40" alt="Docker, GitHub Actions, Vercel, Linux, Jest, Git"/></td></tr>
-<tr><td><b>motion</b></td><td><img src="https://skillicons.dev/icons?i=threejs,figma&perline=8" height="40" alt="Three.js, Figma"/> <img src="https://img.shields.io/badge/Remotion-0B84F3?style=for-the-badge&logo=react&logoColor=white" alt="Remotion"/> <img src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP"/></td></tr>
-<tr><td><b>integra</b></td><td><img src="https://img.shields.io/badge/Mercado_Pago-00B1EA?style=for-the-badge&logo=mercadopago&logoColor=white" alt="Mercado Pago"/> <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/> <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway"/> <img src="https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Cloud API"/> <img src="https://img.shields.io/badge/Meta_CAPI-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Conversions API"/></td></tr>
-</table>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="previa/stack-mobile-dark.svg"/><source media="(max-width: 600px)" srcset="previa/stack-mobile-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="previa/stack-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/stack-light.svg"/><img src="previa/stack-dark.svg" width="100%" alt="Stack de Manuel García por categorías: IA, frontend, backend y datos, pagos e integraciones, testing, infra, diseño y motion."/></picture>
+
+## Actividad
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="previa/actividad-movil-dark.svg"/><source media="(max-width: 600px)" srcset="previa/actividad-movil-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="previa/actividad-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/actividad-light.svg"/><img src="previa/actividad-dark.svg" width="100%" alt="Actividad en GitHub del último año: contribuciones, commits, rachas y lenguajes. Hoy con datos de ejemplo."/></picture>
+
+## Formación y especialidades
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="previa/especialidades-mobile-dark.svg"/><source media="(max-width: 600px)" srcset="previa/especialidades-mobile-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="previa/especialidades-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/especialidades-light.svg"/><img src="previa/especialidades-dark.svg" width="100%" alt="Técnico Universitario en Desarrollo Web (UNER, 2025) y especialidades de práctica con dónde están funcionando."/></picture>
 
 ## Motion
 
-Videos animados **2D y 3D** para redes, con un pipeline propio del guion al render y control de calidad medido en cada etapa. Los detalles, en una charla.
+También hago videos cortos animados, en 2D y 3D, para redes (zero.visual). Armé mi propio pipeline: del guion a la voz, los tiempos y el render, todo sale de comandos. Antes del render final, cada borrador se mide: cuánto se mueve la pantalla y cómo suena.
 
-<p align="center"><sub><code>// construido con método · verificado antes de salir</code></sub></p>
+<a href="mailto:manuelalejandrogarcia@live.com.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="previa/cta-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/cta-light.svg"/><img src="previa/cta-dark.svg" width="100%" alt="¿Tenés un proyecto? Escribime y te cuento cómo armaría un equipo de agentes para hacerlo."/></picture></a>
+
+<sub>Este perfil lo arma un script y lo prueba un verificador antes de salir.</sub>
