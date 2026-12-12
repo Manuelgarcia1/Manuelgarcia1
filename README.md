@@ -16,7 +16,7 @@ Lo chico lo resuelvo directo. Lo grande arranca con un plan que apruebo yo, cada
 
 Casi todo lo que hago es privado porque está en uso. Si querés ver código o una demo, escribime.
 
-<p><picture><source media="(max-width: 600px)" srcset="assets/proyecto-tiendas-mobile-dark.svg"/><img src="assets/proyecto-tiendas-dark.svg" width="49%" alt="Tiendas de ebooks, 3 en vivo: cobran con Mercado Pago, confirman el pago y entregan el archivo solas."/></picture> <a href="https://github.com/Manuelgarcia1/CachiBache"><picture><source media="(max-width: 600px)" srcset="assets/proyecto-cachibache-mobile-dark.svg"/><img src="assets/proyecto-cachibache-dark.svg" width="49%" alt="CachiBache, código abierto: app para reportar baches con foto y GPS, mapa, avisos, panel y reportes en PDF."/></picture></a></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/proyecto-tiendas-mobile-dark.svg"/><img src="assets/proyecto-tiendas-dark.svg" width="49%" alt="Tiendas de ebooks, 3 en vivo: cobran con Mercado Pago, confirman el pago y entregan el archivo solas."/></picture> <a href="https://github.com/Manuelgarcia1/CachiBache"><picture><source media="(max-width: 600px)" srcset="assets/cachibache-mobile-dark.svg"/><img src="assets/cachibache-dark.svg" width="49%" alt="CachiBache, código abierto: app para reportar baches con foto y GPS, mapa, avisos, panel y reportes en PDF."/></picture></a></p>
 
 ## Stack
 
