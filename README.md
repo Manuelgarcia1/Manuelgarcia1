@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="previa/hero-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/hero-light.svg"/><img src="previa/hero-dark.svg" width="100%" alt="Manuel García, software engineer que dirige un equipo de agentes de IA. La IA me da velocidad. El control lo pongo yo."/></picture>
 
-<p><a href="https://www.linkedin.com/in/manuel-alejandro-garc%C3%ADa-207b28230/"><picture><source media="(prefers-color-scheme: dark)" srcset="previa/tecla-linkedin-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/tecla-linkedin-light.svg"/><img src="previa/tecla-linkedin-dark.svg" width="49%" alt="LinkedIn de Manuel García"/></picture></a> <a href="mailto:manuelalejandrogarcia@live.com.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="previa/tecla-email-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/tecla-email-light.svg"/><img src="previa/tecla-email-dark.svg" width="49%" alt="Email: manuelalejandrogarcia@live.com.ar"/></picture></a></p>
+<p align="left"><a href="https://www.linkedin.com/in/manuel-alejandro-garc%C3%ADa-207b28230/"><picture><source media="(prefers-color-scheme: dark)" srcset="previa/tecla-linkedin-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/tecla-linkedin-light.svg"/><img src="previa/tecla-linkedin-dark.svg" width="164" alt="LinkedIn de Manuel García"/></picture></a> <a href="mailto:manuelalejandrogarcia@live.com.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="previa/tecla-email-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/tecla-email-light.svg"/><img src="previa/tecla-email-dark.svg" width="164" alt="Email: manuelalejandrogarcia@live.com.ar"/></picture></a></p>
 
 Programo desde Bolívar para cualquier lado. Hago tiendas que cobran y entregan solas, apps y paneles para que un negocio funcione sin estar encima.
 
@@ -46,6 +46,6 @@ Casi todo lo que hago es privado porque está en uso. Si querés ver código o u
 
 También hago videos cortos animados, en 2D y 3D, para redes (zero.visual). Armé mi propio pipeline: del guion a la voz, los tiempos y el render, todo sale de comandos. Antes del render final, cada borrador se mide: cuánto se mueve la pantalla y cómo suena.
 
-<a href="mailto:manuelalejandrogarcia@live.com.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="previa/cta-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/cta-light.svg"/><img src="previa/cta-dark.svg" width="100%" alt="¿Tenés un proyecto? Escribime y te cuento cómo armaría un equipo de agentes para hacerlo."/></picture></a>
+<a href="mailto:manuelalejandrogarcia@live.com.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="previa/cta-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="previa/cta-light.svg"/><img src="previa/cta-dark.svg" width="260" alt="¿Tenés un proyecto? Escribime y te cuento cómo armaría un equipo de agentes para hacerlo."/></picture></a>
 
 <sub>Este perfil lo arma un script y lo prueba un verificador antes de salir.</sub>
