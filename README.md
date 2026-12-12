@@ -30,4 +30,4 @@ Casi todo lo que hago es privado porque está en uso. Si querés ver código o u
 
 También hago videos cortos animados, en 2D y 3D, para redes (zero.visual). Armé mi propio pipeline: del guion a la voz y el render, todo sale de comandos, y cada borrador se mide antes del render final.
 
-<a href="mailto:manuelalejandrogarcia@live.com.ar"><picture><source media="(max-width: 600px)" srcset="assets/cta-mobile-dark.svg"/><img src="assets/cta-dark.svg" width="100%" alt="¿Tenés un proyecto? Escribime y te cuento cómo armaría un equipo de agentes para hacerlo."/></picture></a>
+<a href="mailto:manuelalejandrogarcia@live.com.ar"><picture><source media="(max-width: 600px)" srcset="assets/escribime-mobile-dark.svg"/><img src="assets/escribime-dark.svg" width="100%" alt="¿Tenés un proyecto? Escribime y te cuento cómo armaría un equipo de agentes para hacerlo."/></picture></a>
